@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://upthere.rishinkalra.com/sitemap.xml
